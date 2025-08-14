@@ -1,0 +1,10 @@
+.java-version
+.vscode/
+.idea/
+target/
+*.cert
+*.sh
+*.json
+PROJECT_STRUCTURE.md
+BUILD_SUMMARY.md
+ENHANCEMENT_SUMMARY.md
