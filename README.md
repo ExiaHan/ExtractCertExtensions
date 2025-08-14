@@ -1,6 +1,6 @@
 # Certificate Extension Extractor
 
-![VibeCoding](./vibe_coding_with_github_copilot.jpeg)
+![VibeCoding](./sticker.jpeg)
 
 The Certificate Extension Extractor provides comprehensive X.509 certificate parsing and analysis, with specialized support for Android device certificate extensions.
 
